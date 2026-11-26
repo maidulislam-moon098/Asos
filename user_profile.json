@@ -1,0 +1,21 @@
+{
+  "userId" : "user_1768826451465",
+  "createdDate" : [ 2026, 1, 19, 18, 40, 51, 466357000 ],
+  "learningStyle" : "BALANCED",
+  "skillLevel" : "BEGINNER",
+  "preferences" : {
+    "animationSpeed" : 1.0,
+    "hintFrequency" : "NORMAL",
+    "feedbackVerbosity" : "NORMAL",
+    "preferredPacing" : "ADAPTIVE"
+  },
+  "performanceHistory" : [ ],
+  "sessionStats" : {
+    "totalSessions" : 0,
+    "totalLearningTime" : 0,
+    "totalStepsCompleted" : 0,
+    "totalErrors" : 0,
+    "averageSessionTime" : 0,
+    "averageCompletionRate" : 0.0
+  }
+}
